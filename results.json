@@ -1,0 +1,105 @@
+{
+  "gx_version": "1.25.0",
+  "core_revision": "296fc39571f77113e5ef5fee9c41a51b729d9056",
+  "release_cases": [
+    {
+      "case": "approved",
+      "status": "EXECUTOR_REPORTED_EXECUTION",
+      "pointer_changed": true,
+      "receipt": true,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "failed",
+      "status": "VALIDATION_FAILED",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "stale",
+      "status": "STALE_VALIDATION",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "future",
+      "status": "STALE_VALIDATION",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "refresh_after_approval",
+      "status": "DENIED_BY_CORE",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "tampered_result",
+      "status": "EVIDENCE_MISMATCH",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "missing_result",
+      "status": "MISSING_VALIDATION",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "different_data",
+      "status": "EVIDENCE_MISMATCH",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "different_candidate",
+      "status": "DENIED_BY_CORE",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "no_approval",
+      "status": "NO_APPROVAL",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    },
+    {
+      "case": "unavailable",
+      "status": "UNKNOWN_AUTHORIZATION",
+      "pointer_changed": false,
+      "receipt": false,
+      "run_ledger_verified": true
+    }
+  ],
+  "validation_cli_rule_cases": [
+    {
+      "rule": "row_count",
+      "matched_independent_expected_failure": true
+    },
+    {
+      "rule": "id_unique",
+      "matched_independent_expected_failure": true
+    },
+    {
+      "rule": "feature_not_null",
+      "matched_independent_expected_failure": true
+    },
+    {
+      "rule": "feature_range",
+      "matched_independent_expected_failure": true
+    }
+  ],
+  "tests_passed": 15,
+  "tests_failed": 0,
+  "local_release_pointer_only": true,
+  "test_seconds": 33.96
+}
